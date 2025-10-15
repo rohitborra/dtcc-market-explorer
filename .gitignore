@@ -4,3 +4,18 @@ dist
 server/public
 vite.config.ts.*
 *.tar.gz
+
+# AWS CLI and installers
+aws/
+awscliv2.zip
+*.zip
+
+# Screenshots and assets
+*.png
+*.jpg
+*.jpeg
+attached_assets/
+
+# Temporary files
+*.tmp
+*.log
